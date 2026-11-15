@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Joint Workshop on Management Engineering and Analytics">
+  <title>Joint Workshop on Management Engineering and Analytics</title>
+  <style>
+    :root {
+      --ink: #20252b;
+      --muted: #66707a;
+      --line: #d8dde3;
+      --ncku: #9b2c2c;
+      --science: #1c3177;
+      --paper: #ffffff;
+      --soft: #f7f8fa;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    a {
+      color: var(--science);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    a:hover { text-decoration-thickness: 2px; }
+
+    .top-rule {
+      height: 6px;
+      background: #50647c;
+    }
+
+    .page {
+      width: min(1040px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    .masthead {
+      padding: 30px 0 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 {
+      max-width: 900px;
+      margin: 0 auto;
+      color: #172334;
+      text-align: center;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 4.5vw, 3.25rem);
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .event-meta {
+      margin: 18px auto 0;
+      text-align: center;
+      color: #39424c;
+      font-size: 1rem;
+    }
+
+    .event-meta span { white-space: nowrap; }
+    .event-meta .sep { padding: 0 0.55rem; color: #9aa1a8; }
+
+    nav {
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.92rem;
+    }
+    nav a {
+      margin-right: 20px;
+      color: #4d5863;
+      text-decoration: none;
+    }
+    nav a:hover { color: var(--science); text-decoration: underline; }
+
+    main { padding-bottom: 48px; }
+    section { padding: 30px 0 4px; }
+    section + section { border-top: 1px solid #eceff2; margin-top: 28px; }
+
+    h2 {
+      margin: 0 0 13px;
+      color: #1e2b3a;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.02rem;
+      color: #303942;
+    }
+
+    p { margin: 0.55rem 0 0; }
+    .note { color: var(--muted); font-size: 0.93rem; }
+
+    .facts {
+      margin: 18px 0 0;
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      border-top: 1px solid var(--line);
+    }
+    .facts dt, .facts dd {
+      margin: 0;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .facts dt { font-weight: 700; color: #45505c; }
+
+    .table-wrap { overflow-x: auto; margin-top: 16px; }
+    table {
+      width: 100%;
+      min-width: 820px;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 0.94rem;
+    }
+    col.time { width: 15%; }
+    col.presenter { width: 22%; }
+    col.affiliation { width: 18%; }
+    col.title { width: 45%; }
+    th, td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      border-top: 2px solid #313b45;
+      background: var(--soft);
+      color: #303942;
+      font-weight: 700;
+    }
+    .session-row td {
+      padding-top: 16px;
+      padding-bottom: 7px;
+      border-bottom: 1px solid #aeb5bd;
+      font-weight: 700;
+      color: #26313c;
+      background: #fff;
+    }
+    .lunch-row td {
+      padding: 12px 10px;
+      color: var(--muted);
+      font-style: italic;
+      background: #fafafa;
+    }
+    .aff-ncku { color: var(--ncku); }
+    .aff-science { color: var(--science); }
+    .pending { color: #a0a6ad; }
+
+    .speakers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 42px;
+      margin-top: 12px;
+    }
+    .speaker-list { margin: 0; padding: 0; list-style: none; }
+    .speaker-list li { margin: 0 0 15px; }
+    .speaker-name { font-weight: 700; }
+    .speaker-fields { color: var(--muted); font-size: 0.91rem; }
+
+    .access-list {
+      margin: 12px 0 0 1.2rem;
+      padding: 0;
+    }
+    .access-list li { margin: 0.35rem 0; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 17px 0 34px;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    @media (max-width: 760px) {
+      .speakers { grid-template-columns: 1fr; gap: 20px; }
+      .facts { grid-template-columns: 110px 1fr; }
+      nav a { display: inline-block; margin: 4px 14px 4px 0; }
+      .event-meta .sep { display: none; }
+      .event-meta span { display: block; }
+    }
+
+    @media print {
+      .top-rule { background: #333; }
+      nav { display: none; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-rule" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="masthead" id="top">
+      <h1>Joint Workshop on Management Engineering and Analytics</h1>
+      <p class="event-meta">
+        <span>Friday, October 9, 2026</span><span class="sep">·</span>
+        <span>10:00–12:00 / 14:00–16:00</span><span class="sep">·</span>
+        <span>Ookayama Campus, Tokyo</span>
+      </p>
+    </header>
+
+    <nav aria-label="Page navigation">
+      <a href="#overview">Overview</a>
+      <a href="#program">Program</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#access">Access</a>
+    </nav>
+
+    <main>
+      <section id="overview">
+        <h2>Workshop Overview</h2>
+        <p>The workshop features research presentations and discussion by researchers affiliated with National Cheng Kung University and Institute of Science Tokyo, covering management engineering, analytics, optimization, artificial intelligence, and related areas. Each presentation is scheduled for 20 minutes.</p>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>Friday, October 9, 2026</dd>
+          <dt>Time</dt>
+          <dd>10:00–12:00 and 14:00–16:00</dd>
+          <dt>Venue</dt>
+          <dd>Large Conference Room, 10th Floor, West Building 8E, Institute of Science Tokyo<br><span lang="ja">東京科学大学 西8号館E棟10階 大会議室</span></dd>
+        </dl>
+      </section>
+
+      <section id="program">
+        <h2>Program</h2>
+        <p class="note">Speakers alternate between NCKU and Science Tokyo, with presentations on related topics scheduled close to one another.</p>
+
+        <div class="table-wrap">
+          <table>
+            <colgroup>
+              <col class="time"><col class="presenter"><col class="affiliation"><col class="title">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Presenter</th>
+                <th scope="col">Affiliation</th>
+                <th scope="col">Presentation Title</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="session-row"><td colspan="4">Morning Session</td></tr>
+              <tr><td>10:00–10:20</td><td>Hao Tieng</td><td class="aff-ncku">NCKU</td><td>Self-Adaptive Dual-Agent Control System for Net Zero using Reinforcement Learning and Generative AI</td></tr>
+              <tr><td>10:20–10:40</td><td>Yuya Hikima</td><td class="aff-science">Science Tokyo</td><td>Zeroth-Order Gradient Estimators under Decision-Dependent Noise</td></tr>
+              <tr><td>10:40–11:00</td><td>Jen-Yen Lin</td><td class="aff-ncku">NCKU</td><td>Learning under Feature Distribution Ambiguity: A Distributionally Robust CVaR Support Vector Machine</td></tr>
+              <tr><td>11:00–11:20</td><td>Ken Kobayashi</td><td class="aff-science">Science Tokyo</td><td>Cardinality-constrained distributionally robust portfolio optimization</td></tr>
+              <tr><td>11:20–11:40</td><td>I-Lin Wang</td><td class="aff-ncku">NCKU</td><td>Network Optimization: Sensor Placement and Influence Scheduling</td></tr>
+              <tr><td>11:40–12:00</td><td>Godai Azuma</td><td class="aff-science">Science Tokyo</td><td>Structure-based Conditions for Tight Conic Relaxations in Rank-One Matrix Completion</td></tr>
+
+              <tr class="lunch-row"><td>12:00–14:00</td><td colspan="3">Lunch break</td></tr>
+
+              <tr class="session-row"><td colspan="4">Afternoon Session</td></tr>
+              <tr><td>14:00–14:20</td><td>Hei-Chia Wang</td><td class="aff-ncku">NCKU</td><td>From Cluster-Based IoT Sensing to Agentic AI: An AIoT Framework for Orchid Greenhouse Management</td></tr>
+              <tr><td>14:20–14:40</td><td>Makoto Yamashita</td><td class="aff-science">Science Tokyo</td><td>Efficient Dual Spectral Projected Gradient Methods for Hidden-Clustering Log-Det Semidefinite Program</td></tr>
+              <tr><td>14:40–15:00</td><td>Wei-Tsong Wang</td><td class="aff-ncku">NCKU</td><td>The Application of Game-based learning, GenAI use, and Visual Metaphor Pedagogy in Management Education</td></tr>
+              <tr><td>15:00–15:20</td><td>Ying Chen</td><td class="aff-science">Science Tokyo</td><td>Self-Serving Attribution Bias and Corporate Acquisitions</td></tr>
+              <tr><td>15:20–15:40</td><td>Cheng-Han Wu</td><td class="aff-ncku">NCKU</td><td>Platform Openness with a Shared Technology Stock: A Differential Game</td></tr>
+              <tr><td>15:40–16:00</td><td>Akiyoshi Shioura</td><td class="aff-science">Science Tokyo</td><td>Extension of Excess Demand Ascending Auction to Multi-Demand Model by Discrete Convex Analysis Approach</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="speakers">
+        <h2>Speakers</h2>
+        <div class="speakers">
+          <div>
+            <h3>NCKU — National Cheng Kung University</h3>
+            <ul class="speaker-list">
+              <li><a class="speaker-name" href="https://researchoutput.ncku.edu.tw/en/persons/jen-yen-lin/" target="_blank" rel="noopener noreferrer">Jen-Yen Lin</a><div class="speaker-fields">SCM, Scheduling &amp; Inventory, Mathematical Programming</div></li>
+              <li><a class="speaker-name" href="https://tienghao.iim.ncku.edu.tw/" target="_blank" rel="noopener noreferrer">Hao Tieng</a><div class="speaker-fields">AI, Energy-Saving &amp; Carbon Reduction, Smart Medicine</div></li>
+              <li><a class="speaker-name" href="http://wkdl.iim.ncku.edu.tw/" target="_blank" rel="noopener noreferrer">Hei-Chia Wang</a><div class="speaker-fields">Text Mining, Deep Learning, Knowledge Discovery</div></li>
+              <li><a class="speaker-name" href="https://ilin.iim.ncku.edu.tw" target="_blank" rel="noopener noreferrer">I-Lin Wang</a><div class="speaker-fields">Network Optimization, Algorithm Design, Scheduling &amp; Routing</div></li>
+              <li><a class="speaker-name" href="https://researchoutput.ncku.edu.tw/en/persons/wei-tsong-wang/" target="_blank" rel="noopener noreferrer">Wei-Tsong Wang</a><div class="speaker-fields">E-Commerce, Knowledge Management, Learning Performance</div></li>
+              <li><a class="speaker-name" href="https://researchoutput.ncku.edu.tw/en/persons/cheng-han-wu/" target="_blank" rel="noopener noreferrer">Cheng-Han Wu</a><div class="speaker-fields">SCM, Sustainable Manufacturing, Pricing</div></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Science Tokyo — Institute of Science Tokyo</h3>
+            <ul class="speaker-list">
+              <li><a class="speaker-name" href="https://godazm.org/" target="_blank" rel="noopener noreferrer">Godai Azuma</a><div class="speaker-fields">Mathematical Optimization, Semidefinite Relaxation, Polynomial Optimization</div></li>
+              <li><a class="speaker-name" href="https://scholar.google.com/citations?user=q558MO8AAAAJ" target="_blank" rel="noopener noreferrer">Ying Chen</a><div class="speaker-fields">Financial Engineering, Text Mining, Causal Inference, Intelligent Informatics</div></li>
+              <li><a class="speaker-name" href="https://yuya-hikima.github.io/" target="_blank" rel="noopener noreferrer">Yuya Hikima</a><div class="speaker-fields">Stochastic Optimization, Zeroth-Order Optimization, Machine Learning</div></li>
+              <li><a class="speaker-name" href="https://kenkoba2119.github.io/" target="_blank" rel="noopener noreferrer">Ken Kobayashi</a><div class="speaker-fields">Mixed-Integer Optimization, Conic Optimization, Machine Learning Applications</div></li>
+              <li><a class="speaker-name" href="http://www.iee.e.titech.ac.jp/~shioura/index.html" target="_blank" rel="noopener noreferrer">Akiyoshi Shioura</a><div class="speaker-fields">Combinatorial Optimization, Mathematical Optimization, Discrete Optimization</div></li>
+              <li><a class="speaker-name" href="https://www.opt.comp.isct.ac.jp/yamashita/" target="_blank" rel="noopener noreferrer">Makoto Yamashita</a><div class="speaker-fields">Mathematical Optimization, Semidefinite Programming, Continuous Optimization</div></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="access">
+        <h2>Access</h2>
+        <p>West Building 8E is Building 21 on the Ookayama Campus map. The walk from the central ticket gate of Ookayama Station to the building takes approximately ten minutes.</p>
+        <ol class="access-list">
+          <li>Leave Ookayama Station through the central ticket gate and walk toward the Science Tokyo main gate.</li>
+          <li>After entering the campus, proceed toward West Building 8E (Building 21).</li>
+          <li>The entrance on the slope side is at the third-floor level. Take the elevator to the 10th floor.</li>
+        </ol>
+        <p class="note"><a href="https://www.isct.ac.jp/en/001/about/campuses-and-offices/ookayama" target="_blank" rel="noopener noreferrer">Official Ookayama Campus map</a> · <a href="https://www.isct.ac.jp/en/001/access" target="_blank" rel="noopener noreferrer">Science Tokyo access information</a></p>
+      </section>
+    </main>
+
+    <footer>
+      Joint Workshop on Management Engineering and Analytics · October 9, 2026
+    </footer>
+  </div>
+</body>
+</html>

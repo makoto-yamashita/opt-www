@@ -1,0 +1,9 @@
+BODY{background-attachment:fixed;background-Image:url(sakura.jpg);margin-left: 30px;}
+.contents { color:#ff8888; font-size:130%; border-left:solid 7px #ffaa00;margin-left: -20px;}
+/*.linker { color:#0000ff; margin: 10px 10px; border-left:solid 7px #aaff00;border-right:solid 7px #aaff00; }*/
+.linker { color:#0000ff; margin: 10px 10px; border-left:solid 7px #aaff00;margin-left: -10px;}
+.normal { color:#000000; font-size:100%;}
+.large  { color:#000000; font-size:200%; }
+.red  { color:#FF0000; font-size:100%; }
+.title { color:#33AAAA; font-style: italic; font-size:150%;margin-left: -20px; }
+hr {color:#aa3300;}

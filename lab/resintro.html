@@ -1,0 +1,178 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<meta name="copyright" content="Nikukyu-Punch" />
+<title>山下研究室 [研究紹介]</title>
+<meta name="description" content="東京工業大学 数理・計算科学専攻 山下研究室" />
+<meta name="keywords" content="東京工業大学,数理・計算科学専攻,山下研究室,数理最適化,連続最適化" />
+<link href="style.css" rel="stylesheet" type="text/css" />
+
+<script type="text/javascript"
+  src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML">
+</script>
+
+</head>
+
+
+<body>
+
+
+<div id="container">
+
+
+<div id="main">
+
+
+<div id="header">
+<h1>このページでは、山下研究室の研究内容を紹介しています。</h1>
+</div>
+<!--/header-->
+
+
+<div class="mainbox">
+
+<h2 class="mb1em">PDF版</h2>
+
+<p> <a href="research-introduction-2024.pdf"> 2024年作成のPDF版ダウンロード </a> <br/>
+  <p> <a href="research-introduction-2015.pdf"> 2015年作成のPDF版ダウンロード </a> <br/>
+    このページの内容は、2015年版PDFをHTMLに調整したものです。上記の 2024年版もご覧ください。<br />
+
+<!--- <fieldset><legend><strong>過去の紹介内容</strong></legend>
+
+＋2013年に作成した研究内容のダイジェスト版は
+<a href="https://makoto-yamashita.github.io/opt-www/yamashita/slides.html">
+https://makoto-yamashita.github.io/opt-www/yamashita/slides.html </a> にあります。<br />
+
+ 
+＋2012年に作成した研究紹介は
+ <a href="research-introduction-2012.pdf"> こちらからダウンロード </a> 
+できます。<br />
+また、<a href="https://makoto-yamashita.github.io/opt-www/yamashita/lab/resintro-2012.html">
+https://makoto-yamashita.github.io/opt-www/yamashita/lab/resintro-2012.html </a> でも見ることができます。
+</fieldset>
+---> 
+</p>
+
+<h2 class="mb1em">研究室紹介</h2>
+
+<h1> 山下真研究室 </h1>
+<span class="color1"> □ 研究分野 ： 数理最適化(特に連続最適化,非線形最適化) </span>
+
+<h2 class="mb1em">研究分野 -数理最適化-</h2>
+
+
+
+山下研では、「制約条件を満たす候補の中から、最善なものを見つけ出す数学的手法」である数理最適化を研究対象としています。山下研のコンセプトは
+<div align="center"> <span class="color1"><font size="5">■<strong>ベストを追求する数学・社会に尽くす数学</strong></font></span>  </div>
+ということができます。<br />
+
+数理最適化の例として、ミックスジュースを作ることを考えてみましょう。
+<div align="center"><img src="./images/intro-pic1.png" width=70% alt="vegetable"></div>
+
+
+たくさんの野菜をあわせて500mlの野菜ジュースを作るのであれば、「すべての野菜を合わせて500ml 以下」という制約条件を満たす野菜の組み合わせの中で、「ビタミンＡとビタミンＣの合計を最も大きくしたい」などのジュースを作ることになります。<br />
+このように数理最適化は社会の各方面に活用場面を持っており、山下研では、その中の一つとして樹木園構成計算なども行っています。
+
+<div align="center"><img src="./images/intro-pic2.png" width=70% alt="orchard"></div>
+
+ここでは、たくさんの木の種類をどのような割合で組み合わせて構成するか、ということが計算対象となり、利益率の高い木を多く含めながらも、遺伝的多様性を配慮する必要があります。この遺伝的多様性を維持する式は行列の固有値に関する不等式によって表現できます。この定式化を用いて、
+<u><b> 半正定値計画問題とよばれる数理最適化問題などにより樹木園構成問題を計算する手法</b></u>なども研究しています。 <br / >
+
+<fieldset><legend><strong>半正定値計画問題の一般形</strong></legend>
+$$
+\begin{array}{rcl}
+\min & : & A_0 \bullet X \\
+\mbox{subject to} & : & A_k \bullet X  = b_k (k=1,\ldots,m) \\
+& & X \succeq O
+\end{array}
+$$
+</fieldset>
+
+<br />
+
+<h2 class="mb1em">数理最適化問題の一般形</h2>
+数理最適化問題の一般形は、目的関数 $$ f: R^n \to R $$ と 実行可能集合 $$ S \subset R^n $$ に対して、
+<fieldset><legend><strong>数理最適化問題の一般形</strong></legend>
+$$\min \ f(x) \ : \ \mbox{subject to} \ x \in S.$$
+</fieldset>
+と表現されます。
+
+<h2 class="mb1em">□数理最適化の面白さ</h2>
+
+<div align="center"><img src="./images/intro-pic3.png" width=40% alt="circle"></div>
+数理最適化分野は、社会の問題から発生する最適化問題に取り組む分野でもあり、左図にある３本の柱を持っています。数理最適化は、
+<div align="center"> <span class="color1"><font size="4"><strong>「数学もコンピュータも楽しめる一粒で２度美味しい研究」</strong></font></span>  </div>
+なのです。その研究の方向性は、
+<div align="center"> <span class="color2"><font size="3">「より<u><b>大きな</b></u>問題を、より<u><b>高速</b></u>に、より<u><b>正確</b></u>に解く」</strong></font></span>  </div>
+というところにあります。
+
+<h2 class="mb1em">□最近の学生の研究テーマ</h2>
+<ul>
+<li>（理論寄り）非線形半正定値計画問題に対する信頼領域法 </li>
+<li>（応用寄り）センサーネットワーク問題に対する短時間計算 </li>
+<li>（応用寄り）強度変調放射線治療における効率的な照射計算 </li>
+</ul>
+などなどあります。
+
+<div align="center"><img src="./images/intro-pic4.png" width=40% alt="protein"><br/>
+ <font size="-1"> センサーネットワーク計算に基づくたんぱく質計算のイメージ </font>
+</div>
+
+
+<h2 class="mb1em">山下研究室を志望する学生へ</h2>
+
+
+＋研究室を選ぶときは、短所を避ける消去法よりも、自分の長所を伸ばすところで選んでください <br />
+＋山下研は、数学もソフトウェア実装も楽しめる、そんな人に合っています <br />
+＋週３～４個のゼミでは、線形代数や凸解析などの基礎知識をベースとして、数理最適化の本を輪読したり、新しい論文について調べたことを発表したり、進めています <br />
+＋卒業論文、修士論文では、新しい最適化計算手法の性能確認のために、ソフトウェアを実装することがよくあり、プログラミング言語としては、MATLAB, C++, 最近では Python などを学生がよく選んでいます <br />
+
+<hr>
+
+<div align="center"><font size = "+1"> <span class="color1"> ♪数理最適化を一緒に楽しく研究していきましょう♪ </span></font> </div>
+
+
+</div>
+<!--/mainbox-->
+
+</div>
+<!--/main-->
+
+
+<div id="side">
+  
+<a href="index.html"><img src="images/logo.png" alt="山下研究室ロゴ" name="logo" width="240" height="160" id="logo" /></a><br />
+<ul class="menu">
+<li><a href="index.html">トップページ</a></li>
+<li><a href="resintro.html">研究紹介</a></li>
+<li><a href="member.html">メンバー</a></li>
+<li><a href="semi.html">ゼミスケジュール</a></li>
+<li><a href="schedule.html">年間スケジュール</a></li>
+<li><a href="hope.html">所属希望の学生へ</a></li>
+<li><a href="thesis.html">修士論文・卒業論文</a></li>
+<li><a href="link.html">リンク</a></li>
+<li><a href="index-e.html">
+<font color="#EE2222"> English </font></a></li>
+</ul>
+
+
+</div>
+<!--/side-->
+
+
+<div id="footer">
+Copyright&copy; 2012-Now [The Yamashita Research Group] All Rights Reserved.<br />
+<a href="http://nikukyu-punch.com/" target="_blank">Template design by Nikukyu-Punch</a>
+</div>
+<!--/footer-->
+
+
+</div>
+<!--/container-->
+
+
+</body>
+</html>
